@@ -35,9 +35,3 @@ Desarrollador de aplicaciones web con formación en tecnologías modernas y expe
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-sierra-829204395/)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sierramartinlfm@gmail.com)
 
----
-
-### 🗣️ Idiomas
-![Español](https://img.shields.io/badge/Español-Nativo-%239A1C1F?style=for-the-badge) 🇪🇸
-![Inglés](https://img.shields.io/badge/Inglés-Fluido-%2300247D?style=for-the-badge) 🇬🇧
-![Francés](https://img.shields.io/badge/Francés-Fluido-%230055A5?style=for-the-badge) 🇫🇷
