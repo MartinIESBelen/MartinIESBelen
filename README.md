@@ -34,3 +34,10 @@ Desarrollador de aplicaciones web con formación en tecnologías modernas y expe
 ### 📬 Conectemos
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-sierra-829204395/)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sierramartinlfm@gmail.com)
+
+---
+
+### 🗣️ Idiomas
+* **Español:** Nativo 🇪🇸
+* **Inglés:** Competencia profesional 🇬🇧 *(O el nivel que tengas, ej: B2, C1...)*
+* **Francés:** Competencia profesional 🇫🇷 *(O el nivel que tengas)*
