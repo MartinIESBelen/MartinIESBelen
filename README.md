@@ -38,6 +38,6 @@ Desarrollador de aplicaciones web con formación en tecnologías modernas y expe
 ---
 
 ### 🗣️ Idiomas
-* **Español:** Nativo 🇪🇸
-* **Inglés:** Competencia profesional 🇬🇧 *(O el nivel que tengas, ej: B2, C1...)*
-* **Francés:** Competencia profesional 🇫🇷 *(O el nivel que tengas)*
+![Español](https://img.shields.io/badge/Español-Nativo-%239A1C1F?style=for-the-badge) 🇪🇸
+![Inglés](https://img.shields.io/badge/Inglés-Fluido-%2300247D?style=for-the-badge) 🇬🇧
+![Francés](https://img.shields.io/badge/Francés-Fluido-%230055A5?style=for-the-badge) 🇫🇷
