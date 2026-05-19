@@ -1,4 +1,4 @@
-# ¡Hola! Soy Martín Sierra Godínez
+# Martín Sierra Godínez
 
 ### Desarrollador Full Stack
 
