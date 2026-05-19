@@ -31,14 +31,6 @@ Desarrollador de aplicaciones web con formación en tecnologías modernas y expe
 
 ---
 
-### 🧠 Competencias clave
-* **Trabajo en equipo y colaboración** en entornos multidisciplinares.
-* **Adaptabilidad y flexibilidad** ante nuevas tecnologías o metodologías.
-* **Responsabilidad, compromiso y puntualidad** con los plazos de entrega.
-* **Comunicación asertiva y eficaz**.
-
----
-
 ### 📬 Conectemos
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-sierra-829204395/)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sierramartinlfm@gmail.com)
