@@ -1,6 +1,6 @@
 # ¡Hola! Soy Martín Sierra Godínez 👋
 
-### Desarrollador Full Stack | Java & Angular
+### Desarrollador Full Stack
 
 Actualmente finalizando el Grado Superior en **Desarrollo de Aplicaciones Web (DAW)** en el IES Belén. 
 
